@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santhiya P - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Santhiya P</h1>
+        <p>Thoothukudi, Tamil Nadu, India</p>
+        <p>Email: <a href="mailto:santhiyaponsekkil@gmail.com">santhiyaponsekkil@gmail.com</a> | Phone: +91-7708727417</p>
+        <div class="links">
+            <a href="https://github.com/">GitHub</a>
+            <a href="https://linkedin.com/">LinkedIn</a>
+            <a href="https://leetcode.com/">LeetCode</a>
+        </div>
+    </header>
+
+    <section>
+        <h2>Education</h2>
+        <ul>
+            <li><strong>P.S.R Engineering College</strong> – B.E Biomedical Engineering (Nov 2022 – May 2026)<br>CGPA: 7.9/10</li>
+            <li>PSP Higher Secondary School – Class XII (Apr 2021 – Mar 2022) | 74%</li>
+            <li>PSP Higher Secondary School – Class X (Apr 2019 – Mar 2020) | 74.80%</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Project</h2>
+        <p><strong>IoT Based Non-Invasive Cortisol Monitoring Device Using GSR Sensor</strong></p>
+        <ul>
+            <li>Non-invasive cortisol monitoring using GSR and vital sensors</li>
+            <li>Real-time data transmission via IoT</li>
+            <li>Helps in stress detection and health tracking</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Internships</h2>
+        <ul>
+            <li><strong>Accura Biomedical Solutions - Cochin</strong>: Hands-on training in biomedical instrumentation</li>
+            <li><strong>Sacred Heart Hospital - Thoothukudi</strong>: Exposure to clinical practices</li>
+            <li><strong>Cyrix Health Care - Cochin</strong>: Trained in diagnostic and equipment handling</li>
+            <li><strong>Teachnook - Bengaluru</strong>: Completed course in Nano Technology</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Certifications</h2>
+        <ul>
+            <li>KAV Biomedical Equipment Training (Advanced equipment troubleshooting)</li>
+            <li>Cyrix Health Care Pvt Ltd (Ultrasound machine application)</li>
+            <li>AI-CONCLAVE (Mepco Schlenk Engineering College)</li>
+            <li>Indian Society for Technical Education Tamil Nadu Section (Medical Equipment)</li>
+            <li>Teachnook (Course Completion)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Technical Skills</h2>
+        <ul>
+            <li><strong>Programming:</strong> C, C++, JavaScript</li>
+            <li><strong>Web Development:</strong> HTML, CSS</li>
+            <li><strong>Database:</strong> MongoDB</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Soft Skills & Interests</h2>
+        <p>Leadership, Teamwork, Communication, Problem-solving, Time Management, Adaptability, Creativity, Public Speaking, Decision Making, Pencil Sketching, Glass Painting, Competitive Coding, UI/UX Designing</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Santhiya P</p>
+    </footer>
+
+</body>
+</html>
